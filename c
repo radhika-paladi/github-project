@@ -1,2 +1,1 @@
-hi c 
-hello c
+how are you
